@@ -7,6 +7,7 @@ export default function Module01Page() {
             <div className="flex flex-col">
                 <Link href={"/module-01/about"} className="text-blue-600 underline">Go to about</Link>
                 <Link href={"/module-01/me"} className="text-blue-600 underline">Go to me</Link>
+                <Link href={"/module-01/skills"} className="text-blue-600 underline">Go to skills</Link>
             </div>
         </div>
     )

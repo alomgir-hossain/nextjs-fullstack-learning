@@ -2,7 +2,7 @@ import Link from "next/link"
 
 const skills = ["React", "Node.js", "Express.js", "Nest.js", "Next.js", "React Native", "LangChain", "LangGraph"]
 
-const page = () => {
+const Skills = () => {
     return (
         <div>
             <p>My Skills</p>
@@ -12,6 +12,7 @@ const page = () => {
                 ))}
             </div>
             <div className='flex flex-col mt-5'>
+                <Link href={"/module-01"} className='text-blue-400 underline'>Module 01</Link>
                 <Link href={"/module-01/about"} className='text-blue-400 underline'>Go to about</Link>
                 <Link href={"/module-01/me"} className='text-blue-400 underline'>Go to me</Link>
             </div>
@@ -19,4 +20,4 @@ const page = () => {
     )
 }
 
-export default page
+export default Skills
